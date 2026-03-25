@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anniversary</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0d0d0d;
+    color: white;
+    overflow-x: hidden;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.heart {
+    font-size: 60px;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 28px;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 1s;
+}
+
+.gallery {
+    padding: 50px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="heart">❤️</div>
+    <div class="title">Happy 13th Anniversary Ghaniyah ❤️</div>
+</div>
+
+<div class="gallery">
+
+<img src="https://i.postimg.cc/zV9kYMJc/b.png">
+<img src="https://i.postimg.cc/6yDhxSWW/B1.png">
+<img src="https://i.postimg.cc/fJ6vQFzW/B2.png">
+<img src="https://i.postimg.cc/6yDhxSW3/B3.png">
+<img src="https://i.postimg.cc/ykwTC51V/B4.png">
+<img src="https://i.postimg.cc/nC61f5FX/B5.png">
+<img src="https://i.postimg.cc/mt0SWqL1/B6.png">
+<img src="https://i.postimg.cc/w7SkYPqm/B7.png">
+<img src="https://i.postimg.cc/jDP4xX22/B8.png">
+<img src="https://i.postimg.cc/k2KvJcG8/b9.png">
+
+</div>
+
+</body>
+</html>
